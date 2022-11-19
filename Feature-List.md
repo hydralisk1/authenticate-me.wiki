@@ -29,10 +29,10 @@
 ## Multi-language Support
 
 * This web application supports English and Korean.
-* Users can change language before they log in.
+* Users can set their proper language before they log in.
 
 ## Google Maps API
 
 * Users can set their location automatically when they create groups.
-* Users can get latitude and longitude based on address they put.
+* Users can set their preferred language before they log in.
 * Users can see maps on event detail page and on group settings page.
