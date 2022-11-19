@@ -1,0 +1,1 @@
+## [Database Schema](https://github.com/hydralisk1/authenticate-me/blob/main/assets/meetup_dbdiagram.png?raw=true)
